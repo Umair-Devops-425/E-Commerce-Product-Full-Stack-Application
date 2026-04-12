@@ -1,0 +1,29 @@
+{
+  "name": "e-commerce-product-full-stack-application",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon backend/server.js"
+  },
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Umair-Devops-425/E-Commerce-Product-Full-Stack-Application.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Umair-Devops-425/E-Commerce-Product-Full-Stack-Application/issues"
+  },
+  "homepage": "https://github.com/Umair-Devops-425/E-Commerce-Product-Full-Stack-Application#readme",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
